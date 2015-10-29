@@ -8,4 +8,4 @@ In general, ROS Control Center offers an easy way to
  - call services.
  - show and change parameters.
 
-However, further features like custom formatting, a console (`rosout`) output, a battery status view or an advanced mode are implemented for better usability. More information can be found in the [Tutorial](https://github.com/gaug-cns/ros-control-center/wiki/Tutorial)
+However, further features like custom formatting, a console (`rosout`) output, a battery status view, a camera stream view or an advanced mode are implemented for better usability. More information can be found in the [Tutorial](https://github.com/gaug-cns/ros-control-center/wiki/Tutorial)
