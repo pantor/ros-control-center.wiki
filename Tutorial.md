@@ -5,4 +5,4 @@ services and parameters can be grouped together for a better overview. This work
 
 ROS Control Center supports images and camera streams via the `web_video_server` package. If camera and camera info messages are published according to the `web_video_server` standards, the stream is shown with the settings made in `config.json`.
 
-Further preferences can be adapted in `config.json`.
+In the right bottom corner, a battery status bar can be shown. Therefore, the battery topic can be adapted in `config.json`.
