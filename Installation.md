@@ -1,3 +1,3 @@
-On your ROS robot, the _rosbridge_suite_ from Robot Web Tools needs to run.
+On your ROS robot, the `rosbridge_suite` from [Robot Web Tools](http://robotwebtools.org) needs to run.
 
-The control center runs on any other computer (in particular without ROS...) in the same network. Simply rename _config.example.json_ to _config.json_ and change the IP address to your robot. Finally, open _index.html_ in a browser.
+The control center runs on any other computer (in particular without ROS...) in the same network. Simply rename `config.example.json` to `config.json` and change the IP address to your robot. Finally, open `index.html` in a browser.
