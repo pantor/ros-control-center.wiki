@@ -2,9 +2,9 @@ This control center is a universal tool for controlling robots running ROS. It r
 
 ![screenshot](https://raw.githubusercontent.com/gaug-cns/ros-control-center/master/images/screenshot.png)
 
-ROS Control Center can...
+In general, ROS Control Center offers an easy way to
  - show nodes, topics and service names.
  - subscribe and publish messages.
  - call services.
  - show and change parameters.
- - show data with easy custom formatting.
+However, further features like custom formatting, a console (`rosout`) output, a battery status view or an advanced mode are implemented for better usability. More information can be found in the [Tutorial](asdf)
