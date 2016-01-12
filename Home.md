@@ -1,4 +1,4 @@
-# Tutorial
+### Tutorial
 
 The right sidebar shows a logger output (`rosout` by default). On the left, group names are shown. ROS topics, 
 services and parameters can be grouped together for a better overview. This works as follows:
